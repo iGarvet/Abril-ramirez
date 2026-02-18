@@ -1,0 +1,76 @@
+/* ─── PÚBLICO OBJETIVO ───────────────────────────────────────────── */
+#publico {
+  background: var(--navy);
+  color: #fff;
+}
+
+.publico-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.publico-header .section-label {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.publico-header .section-title {
+  color: #fff;
+}
+
+.publico-header .section-desc {
+  color: rgba(255, 255, 255, 0.6);
+  margin: 0 auto;
+}
+
+.publico-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.publico-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  transition:
+    transform 0.01s,
+    background var(--transition),
+    border-color var(--transition);
+}
+
+.publico-card:hover {
+  transform: translateY(-5px) !important;
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(74, 144, 226, 0.5);
+}
+
+.publico-card-icon {
+  width: 52px;
+  height: 52px;
+  background: rgba(74, 144, 226, 0.2);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.2rem;
+  font-size: 1.4rem;
+}
+
+.publico-card-title {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+}
+
+.publico-card-desc {
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 1.7;
+}
+
+.publico-header .section-title .title-accent {
+  color: #7BB8F0;
+  font-style: italic;
+}

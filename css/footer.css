@@ -1,0 +1,79 @@
+/* ─── FOOTER ─────────────────────────────────────────────────────── */
+footer {
+    background: var(--navy);
+    color: rgba(255, 255, 255, .75);
+    padding: 4rem 0 0;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 3rem;
+    padding-bottom: 3rem;
+}
+
+.footer-brand-name {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: .4rem;
+}
+
+.footer-brand-sub {
+    font-size: .75rem;
+    color: rgba(255, 255, 255, .45);
+    margin-bottom: 1rem;
+}
+
+.footer-brand-desc {
+    font-size: .82rem;
+    line-height: 1.7;
+    max-width: 280px;
+}
+
+.footer-col-title {
+    font-size: .8rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, .45);
+    margin-bottom: 1.2rem;
+}
+
+.footer-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: .7rem;
+}
+
+.footer-links a {
+    font-size: .87rem;
+    transition: color var(--transition);
+}
+
+.footer-links a:hover {
+    color: var(--blue-bright);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, .08);
+    padding: 1.5rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.footer-bottom p {
+    font-size: .78rem;
+    color: rgba(255, 255, 255, .35);
+}
+
+.cedula-footer {
+    font-size: .75rem;
+    color: rgba(255, 255, 255, .35);
+}
+

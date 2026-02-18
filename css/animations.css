@@ -1,0 +1,30 @@
+/* ─── SCROLL ANIMATIONS ─────────────────────────────────────────── */
+.fade-up {
+    opacity: 0;
+    transform: translateY(32px);
+    /* transform más corto para que el hover en cards sea ágil; delay solo en opacity */
+    transition: opacity .7s ease, transform .25s ease;
+}
+
+.fade-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Delay solo en opacity (scroll-in), no en transform (hover) */
+.stagger-1 {
+    transition: opacity .7s ease .1s, transform .25s ease 0s;
+}
+
+.stagger-2 {
+    transition: opacity .7s ease .2s, transform .25s ease 0s;
+}
+
+.stagger-3 {
+    transition: opacity .7s ease .3s, transform .25s ease 0s;
+}
+
+.stagger-4 {
+    transition: opacity .7s ease .4s, transform .25s ease 0s;
+}
+

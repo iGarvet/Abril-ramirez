@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abril Ramírez Cabañas — Neuropsicología Clínica</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="css/main.css" />
+</head>
+
+<body>
+
+    <!-- ═══ NAVBAR ════════════════════════════════════════════════════ -->
+    <nav id="navbar">
+        <div class="nav-inner">
+            <a href="#inicio" class="nav-logo">
+                <span class="nav-logo-name">Abril Ramírez</span>
+                <span class="nav-logo-sub">Neuropsicología Clínica</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre Mí</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+
+            <a href="https://wa.me/522221234567?text=Hola,%20me%20gustar%C3%ADa%20agendar%20una%20cita." target="_blank"
+                class="btn-nav">
+                <i class="fa-regular fa-calendar-check" aria-hidden="true"></i> Agendar Cita
+            </a>
+
+            <button class="hamburger" id="hamburgerBtn" aria-label="Menú">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile overlay + panel -->
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+    <div class="mobile-panel" id="mobilePanel">
+        <button class="mobile-panel-close" id="mobilePanelClose" aria-label="Cerrar menú" type="button">
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+        <ul>
+            <li><a href="#inicio" class="mobile-link">Inicio</a></li>
+            <li><a href="#sobre-mi" class="mobile-link">Sobre Mí</a></li>
+            <li><a href="#servicios" class="mobile-link">Servicios</a></li>
+            <li><a href="#contacto" class="mobile-link">Contacto</a></li>
+        </ul>
+        <a href="https://wa.me/522221234567?text=Hola,%20me%20gustar%C3%ADa%20agendar%20una%20cita." target="_blank"
+            class="btn-nav"><i class="fa-regular fa-calendar-check" aria-hidden="true"></i> Agendar Cita</a>
+    </div>
+
+    <!-- ═══ HERO ═══════════════════════════════════════════════════════ -->
+    <section id="inicio">
+        <div class="hero-bg"></div>
+        <div class="hero-inner container">
+
+            <!-- Content -->
+            <div class="hero-content">
+                <div class="hero-eyebrow">Neuropsicología Clínica · Puebla</div>
+                <h1 class="hero-title">Tu bienestar <span>cognitivo</span> en las mejores manos</h1>
+                <p class="hero-desc">Evaluación, diagnóstico y rehabilitación neuropsicológica con un enfoque humano y
+                    científico. Cuida tu cerebro, transforma tu vida.</p>
+                <p class="hero-cedula">Cédula profesional: 14002149</p>
+                <div class="hero-actions">
+                    <a href="https://wa.me/5212221323174?text=Hola,%20me%20gustar%C3%ADa%20agendar%20una%20cita."
+                        target="_blank" class="btn-primary"><i class="fa-regular fa-calendar-check"
+                            aria-hidden="true"></i> Agendar Cita</a>
+                    <a href="#servicios" class="btn-outline">Conocer Servicios</a>
+                </div>
+                <div class="hero-badges">
+                    <div class="hero-badge">
+                        <span class="hero-badge-num">500+</span>
+                        <span class="hero-badge-label">Pacientes atendidos</span>
+                    </div>
+                    <div class="hero-badge-divider"></div>
+                    <div class="hero-badge">
+                        <span class="hero-badge-num">8+</span>
+                        <span class="hero-badge-label">Años de experiencia</span>
+                    </div>
+                    <div class="hero-badge-divider"></div>
+                    <div class="hero-badge">
+                        <span class="hero-badge-num">98%</span>
+                        <span class="hero-badge-label">Satisfacción</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Visual -->
+            <div class="hero-visual">
+                <div class="hero-photo-frame" id="photoFrame">
+                    <div class="hero-photo-bg"></div>
+
+                    <div class="hero-photo">
+                        <img src="img/Abril.jpg" alt="Foto profesional de Abril Ramírez" />
+                    </div>
+
+                    <!-- Floating cards -->
+                    <div class="float-card float-card-1">
+                        <div class="float-icon icon-blue"><i class="fa-solid fa-brain" aria-hidden="true"></i></div>
+                        <div>
+                            <div class="float-label">Evaluación cognitiva</div>
+                            <div class="float-sub">Diagnóstico integral</div>
+                        </div>
+                    </div>
+
+                    <div class="float-card float-card-2">
+                        <div class="float-icon icon-pink"><i class="fa-solid fa-heart" aria-hidden="true"></i></div>
+                        <div>
+                            <div class="float-label">Atención personalizada</div>
+                            <div class="float-sub">Proceso humano</div>
+                        </div>
+                    </div>
+
+                    <div class="float-card float-card-3">
+                        <div class="float-online">
+                            <span class="online-dot"></span>
+                            Sesiones disponibles
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ═══ SOBRE MÍ ════════════════════════════════════════════════ -->
+    <section id="sobre-mi">
+        <div class="container">
+            <div class="about-grid">
+
+                <!-- Photo col -->
+                <div class="about-photo-wrap fade-up">
+                    <div class="about-photo-inner">
+                        <div class="about-photo-badge">
+                            <span class="num">8+</span>
+                            <span class="label">Años de<br>experiencia</span>
+                        </div>
+                        <div class="about-photo">
+                            <img src="img/Abril.jpg" alt="Abril Ramírez en consulta" />
+                        </div>
+                        <div class="about-photo-deco"></div>
+                    </div>
+                </div>
+
+                <!-- Content col -->
+                <div class="about-content">
+                    <div class="section-label fade-up">Sobre Mí</div>
+                    <h2 class="section-title fade-up stagger-1">Neuropsicologa <br> Abril <span>Ramírez Cabañas</span>
+                    </h2>
+                    <p class="section-desc fade-up stagger-2 about-desc-first">
+                        Soy neuropsicóloga clínica con más de 8 años de experiencia trabajando con pacientes que buscan
+                        mejorar su calidad de vida cognitiva. Mi enfoque integra el rigor científico con una atención
+                        cálida y personalizada.
+                    </p>
+                    <p class="section-desc fade-up stagger-2 about-desc-second">
+                        Cada persona es única: diseño planes de evaluación y rehabilitación adaptados específicamente a
+                        las necesidades, historia y metas de cada paciente.
+                    </p>
+
+                    <blockquote class="fade-up stagger-3">
+                        <p>"El cerebro tiene una capacidad extraordinaria para cambiar. Mi trabajo es acompañarte en ese
+                            proceso de transformación con ciencia, empatía y compromiso."</p>
+                    </blockquote>
+
+                    <div class="timeline">
+                        <div class="timeline-item fade-up">
+                            <div class="timeline-dot"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></div>
+                            <div class="timeline-body">
+                                <div class="timeline-year">2012 – 2016</div>
+                                <div class="timeline-title">Licenciatura en Psicología</div>
+                                <div class="timeline-sub">Benemérita Universidad Autónoma de Puebla (BUAP)</div>
+                            </div>
+                        </div>
+                        <div class="timeline-item fade-up stagger-1">
+                            <div class="timeline-dot"><i class="fa-solid fa-award" aria-hidden="true"></i></div>
+                            <div class="timeline-body">
+                                <div class="timeline-year">2017 – 2019</div>
+                                <div class="timeline-title">Maestría en Neuropsicología Clínica</div>
+                                <div class="timeline-sub">Especialización en evaluación y diagnóstico neuropsicológico
+                                </div>
+                            </div>
+                        </div>
+                        <div class="timeline-item fade-up stagger-2">
+                            <div class="timeline-dot"><i class="fa-solid fa-brain" aria-hidden="true"></i></div>
+                            <div class="timeline-body">
+                                <div class="timeline-year">2020 – 2021</div>
+                                <div class="timeline-title">Especialidad en Rehabilitación Cognitiva</div>
+                                <div class="timeline-sub">Certificación en neurorehabilitación para adultos mayores
+                                </div>
+                            </div>
+                        </div>
+                        <div class="timeline-item fade-up stagger-3">
+                            <div class="timeline-dot"><i class="fa-solid fa-briefcase" aria-hidden="true"></i></div>
+                            <div class="timeline-body">
+                                <div class="timeline-year">2016 – Presente</div>
+                                <div class="timeline-title">Práctica Clínica Privada</div>
+                                <div class="timeline-sub">Consulta privada en Puebla, México · Cédula 14002149</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ SERVICIOS ═══════════════════════════════════════════════ -->
+    <section id="servicios">
+        <div class="container">
+            <div class="services-header">
+                <div class="section-label fade-up">Servicios</div>
+                <h2 class="section-title fade-up stagger-1">¿En qué te puedo <span>ayudar</span>?</h2>
+                <p class="section-desc fade-up stagger-2">Servicios especializados con un enfoque integral, basados en
+                    evidencia científica y adaptados a cada persona.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Card 1 -->
+                <div class="service-card fade-up">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M14 4C9.58 4 6 7.58 6 12c0 2.8 1.4 5.27 3.53 6.8L9 22h10l-.53-3.2C20.6 17.27 22 14.8 22 12c0-4.42-3.58-8-8-8Z"
+                                stroke="#2D6FA3" stroke-width="1.8" fill="rgba(45,111,163,.12)" />
+                            <line x1="11" y1="22" x2="17" y2="22" stroke="#4A90E2" stroke-width="1.8"
+                                stroke-linecap="round" />
+                            <line x1="12" y1="25" x2="16" y2="25" stroke="#4A90E2" stroke-width="1.8"
+                                stroke-linecap="round" />
+                            <circle cx="10" cy="12" r="1.5" fill="#4A90E2" />
+                            <circle cx="14" cy="10" r="1.5" fill="#4A90E2" />
+                            <circle cx="18" cy="12" r="1.5" fill="#4A90E2" />
+                            <line x1="10" y1="12" x2="14" y2="10" stroke="#7BB8F0" stroke-width="1" opacity=".6" />
+                            <line x1="14" y1="10" x2="18" y2="12" stroke="#7BB8F0" stroke-width="1" opacity=".6" />
+                        </svg>
+                    </div>
+                    <div class="service-title">Evaluación Neuropsicológica</div>
+                    <p class="service-desc">Valoración integral de las funciones cognitivas mediante pruebas
+                        estandarizadas para obtener un diagnóstico preciso.</p>
+                    <ul class="service-features">
+                        <li>Evaluación de memoria y atención</li>
+                        <li>Funciones ejecutivas y lenguaje</li>
+                        <li>Informe clínico detallado</li>
+                        <li>Sesión de retroalimentación</li>
+                    </ul>
+                    <a href="#contacto" class="service-btn">Más información →</a>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="service-card fade-up stagger-1">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="5" y="8" width="18" height="13" rx="3" stroke="#2D6FA3" stroke-width="1.8"
+                                fill="rgba(45,111,163,.12)" />
+                            <path d="M9 8V6a5 5 0 0 1 10 0v2" stroke="#4A90E2" stroke-width="1.8" />
+                            <circle cx="14" cy="14.5" r="2.5" fill="#4A90E2" />
+                            <path d="M14 17v2" stroke="#2D6FA3" stroke-width="1.8" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <div class="service-title">Rehabilitación Cognitiva</div>
+                    <p class="service-desc">Programa personalizado de entrenamiento cognitivo para recuperar o compensar
+                        funciones afectadas.</p>
+                    <ul class="service-features">
+                        <li>Plan de intervención individualizado</li>
+                        <li>Técnicas basadas en evidencia</li>
+                        <li>Seguimiento y ajuste continuo</li>
+                        <li>Apoyo a familiares y cuidadores</li>
+                    </ul>
+                    <a href="#contacto" class="service-btn">Más información →</a>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="service-card fade-up stagger-2">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M8 20 L14 8 L20 20" stroke="#2D6FA3" stroke-width="1.8" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path d="M10.5 16h7" stroke="#4A90E2" stroke-width="1.8" stroke-linecap="round" />
+                            <circle cx="20" cy="8" r="3" fill="rgba(45,111,163,.2)" stroke="#4A90E2"
+                                stroke-width="1.5" />
+                            <circle cx="8" cy="8" r="3" fill="rgba(45,111,163,.2)" stroke="#4A90E2"
+                                stroke-width="1.5" />
+                        </svg>
+                    </div>
+                    <div class="service-title">Rehabilitación Perceptual y Motriz</div>
+                    <p class="service-desc">Intervención especializada en alteraciones sensoriales, perceptuales y de
+                        coordinación motriz.</p>
+                    <ul class="service-features">
+                        <li>Evaluación sensorial y motriz</li>
+                        <li>Ejercicios de integración perceptual</li>
+                        <li>Coordinación visomotora</li>
+                        <li>Enfoque multidisciplinario</li>
+                    </ul>
+                    <a href="#contacto" class="service-btn">Más información →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ PÚBLICO OBJETIVO ════════════════════════════════════════ -->
+    <section id="publico">
+        <div class="container">
+            <div class="publico-header">
+                <div class="section-label fade-up">¿Para quién?</div>
+                <h2 class="section-title fade-up stagger-1">A Quién Va <span class="title-accent">Dirigido</span></h2>
+                <p class="section-desc fade-up stagger-2">Atención especializada para personas que buscan comprender y
+                    mejorar su salud cognitiva en diferentes etapas de la vida.</p>
+            </div>
+            <div class="publico-grid">
+                <div class="publico-card fade-up">
+                    <div class="publico-card-icon"><i class="fa-solid fa-user-clock" aria-hidden="true"></i></div>
+                    <div class="publico-card-title">Adultos mayores</div>
+                    <p class="publico-card-desc">Personas con deterioro cognitivo leve, demencia o Alzheimer en etapas
+                        iniciales que buscan mantener su independencia y calidad de vida.</p>
+                </div>
+                <div class="publico-card fade-up stagger-1">
+                    <div class="publico-card-icon"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i></div>
+                    <div class="publico-card-title">Dificultades de atención y memoria</div>
+                    <p class="publico-card-desc">Adultos con problemas para concentrarse, olvidar información
+                        frecuentemente o con diagnóstico de TDAH que impacta su vida cotidiana.</p>
+                </div>
+                <div class="publico-card fade-up stagger-2">
+                    <div class="publico-card-icon"><i class="fa-solid fa-hands-holding" aria-hidden="true"></i></div>
+                    <div class="publico-card-title">Alteraciones perceptuales o motrices</div>
+                    <p class="publico-card-desc">Personas post-ACV, lesión cerebral traumática u otras condiciones que
+                        afectan la percepción, el movimiento o la coordinación.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ CONTACTO ════════════════════════════════════════════════ -->
+    <section id="contacto">
+        <div class="container">
+            <div class="services-header contact-header">
+                <div class="section-label fade-up">Contacto</div>
+                <h2 class="section-title fade-up stagger-1">Comencemos tu <span>proceso</span></h2>
+            </div>
+            <div class="contact-grid">
+
+                <!-- Form -->
+                <div class="fade-up">
+                    <div class="form-title">Envíame un mensaje</div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fname">Nombre completo</label>
+                            <input type="text" id="fname" placeholder="Tu nombre" />
+                        </div>
+                        <div class="form-group">
+                            <label for="fphone">Teléfono</label>
+                            <input type="tel" id="fphone" placeholder="222 000 0000" />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="femail">Correo electrónico</label>
+                        <input type="email" id="femail" placeholder="correo@ejemplo.com" />
+                    </div>
+                    <div class="form-group">
+                        <label for="fmsg">Mensaje</label>
+                        <textarea id="fmsg" placeholder="Cuéntame brevemente sobre lo que buscas..."></textarea>
+                    </div>
+                    <button class="btn-primary" id="sendFormBtn" type="button">
+                        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Enviar por WhatsApp
+                    </button>
+                </div>
+
+                <!-- Info -->
+                <div class="fade-up stagger-2">
+                    <div class="contact-info-title">Información de contacto</div>
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <div class="contact-item-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></div>
+                            <div>
+                                <div class="contact-item-label">Teléfono</div>
+                                <div class="contact-item-value">(222) 132 3174</div>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-item-icon"><i class="fa-regular fa-envelope" aria-hidden="true"></i></div>
+                            <div>
+                                <div class="contact-item-label">Correo</div>
+                                <div class="contact-item-value">abril@neuropsicologia.mx</div>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-item-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></div>
+                            <div>
+                                <div class="contact-item-label">Ubicación</div>
+                                <div class="contact-item-value">Puebla, Puebla, México</div>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-item-icon"><i class="fa-regular fa-clock" aria-hidden="true"></i></div>
+                            <div>
+                                <div class="contact-item-label">Horarios</div>
+                                <div class="contact-item-value">Lun–Vie 9:00 – 19:00 · Sáb 9:00 – 14:00</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="btn-whatsapp"
+                        onclick="window.open('https://wa.me/5212221323174?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita.','_blank')">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+                        </svg>
+                        Chatear por WhatsApp
+                    </button>
+
+                    <div class="contact-note">
+                        <i class="fa-regular fa-comment-dots" aria-hidden="true"></i> La primera consulta incluye una
+                        valoración inicial sin costo. Te proporcionaré una cotización
+                        personalizada según tus necesidades específicas.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ FOOTER ══════════════════════════════════════════════════ -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand-name">Abril Ramírez Cabañas</div>
+                    <div class="footer-brand-sub">Neuropsicología Clínica · Puebla, México</div>
+                    <p class="footer-brand-desc">Comprometida con el bienestar cognitivo y la calidad de vida de cada
+                        persona que llega a consulta.</p>
+                </div>
+                <div>
+                    <div class="footer-col-title">Navegación</div>
+                    <ul class="footer-links">
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#sobre-mi">Sobre Mí</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="footer-col-title">Servicios</div>
+                    <ul class="footer-links">
+                        <li><a href="#servicios">Evaluación Neuropsicológica</a></li>
+                        <li><a href="#servicios">Rehabilitación Cognitiva</a></li>
+                        <li><a href="#servicios">Rehabilitación Perceptual y Motriz</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Abril Ramírez Cabañas. Todos los derechos reservados.</p>
+                <span class="cedula-footer">Cédula Profesional: 14002149</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP + ScrollTrigger (animaciones premium) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="js/nav.js"></script>
+    <script src="js/scroll-animations.js"></script>
+    <script src="js/hero-parallax.js"></script>
+    <script src="js/form-whatsapp.js"></script>
+    <script src="js/smooth-scroll.js"></script>
+</body>
+
+</html>

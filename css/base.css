@@ -1,0 +1,103 @@
+/* ─── CUSTOM PROPERTIES Y BASE ───────────────────────────────────── */
+:root {
+    --blue-deep: #2D6FA3;
+    --blue-bright: #4A90E2;
+    --bg: #FAFCFF;
+    --text-dark: #0F1B2D;
+    --text-muted: #5A7A9A;
+    --text-secondary: #3D5A78;
+    --blue-pale: #E8F2FC;
+    --navy: #0F1B2D;
+
+    --font-display: 'Playfair Display', Georgia, serif;
+    --font-body: 'DM Sans', system-ui, sans-serif;
+
+    --container-max: 1200px;
+    --container-padding: 2rem;
+
+    --radius-sm: 8px;
+    --radius-md: 14px;
+    --radius-lg: 24px;
+
+    --shadow-sm: 0 2px 8px rgba(26, 58, 92, .08);
+    --shadow-md: 0 8px 32px rgba(26, 58, 92, .12);
+    --shadow-lg: 0 16px 48px rgba(26, 58, 92, .16);
+    --shadow-xl: 0 24px 64px rgba(26, 58, 92, .22);
+
+    --transition: 0.3s ease;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+::selection {
+    background: var(--blue-bright);
+    color: #fff;
+}
+
+body {
+    font-family: var(--font-body);
+    background: var(--bg);
+    color: var(--text-dark);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Botones genéricos */
+.btn-primary,
+.btn-outline {
+    display: inline-flex;
+    align-items: center;
+    gap: .6rem;
+    padding: .85rem 2rem;
+    border-radius: 50px;
+    font-family: var(--font-body);
+    font-size: .95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background var(--transition), color var(--transition), transform var(--transition), box-shadow var(--transition);
+}
+
+.btn-primary {
+    background: var(--blue-deep);
+    color: #fff;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: var(--blue-bright);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 28px rgba(74, 144, 226, .4);
+}
+
+.btn-outline {
+    border: 2px solid var(--blue-deep);
+    color: var(--blue-deep);
+    background: transparent;
+}
+
+.btn-outline:hover {
+    background: var(--blue-deep);
+    color: #fff;
+    transform: translateY(-2px);
+}
+
