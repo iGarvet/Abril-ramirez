@@ -10,6 +10,8 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap"
         rel="stylesheet" />
+    <link rel="preconnect" href="https://assets.calendly.com">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <link rel="stylesheet" href="css/main.css" />
 </head>
@@ -28,6 +30,8 @@
                 <li><a href="#inicio">Inicio</a></li>
                 <li><a href="#sobre-mi">Sobre Mí</a></li>
                 <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#modalidad">Modalidades</a></li>
+                <li><a href="#agendar">Precios</a></li>
                 <li><a href="#contacto">Contacto</a></li>
             </ul>
 
@@ -52,6 +56,8 @@
             <li><a href="#inicio" class="mobile-link">Inicio</a></li>
             <li><a href="#sobre-mi" class="mobile-link">Sobre Mí</a></li>
             <li><a href="#servicios" class="mobile-link">Servicios</a></li>
+            <li><a href="#modalidad" class="mobile-link">Modalidades</a></li>
+            <li><a href="#agendar" class="mobile-link">Precios</a></li>
             <li><a href="#contacto" class="mobile-link">Contacto</a></li>
         </ul>
         <a href="https://wa.me/522221234567?text=Hola,%20me%20gustar%C3%ADa%20agendar%20una%20cita." target="_blank"
@@ -173,11 +179,13 @@
 
                     <div class="timeline">
                         <div class="timeline-item fade-up">
-                            <div class="timeline-dot"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></div>
+                            <div class="timeline-dot"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                            </div>
                             <div class="timeline-body">
                                 <div class="timeline-year">2012 – 2016</div>
                                 <div class="timeline-title">Licenciatura en Psicología</div>
-                                <div class="timeline-sub">Benemérita Universidad Autónoma de Puebla (BUAP)</div>
+                                <div class="timeline-sub">Universidad Popular Autónoma del Estado de Puebla" (UPAEP)
+                                </div>
                             </div>
                         </div>
                         <div class="timeline-item fade-up stagger-1">
@@ -254,7 +262,7 @@
                 </div>
 
                 <!-- Card 2 -->
-                <div class="service-card fade-up stagger-1">
+                <div class="service-card fade-up stagger-2">
                     <div class="service-icon">
                         <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <rect x="5" y="8" width="18" height="13" rx="3" stroke="#2D6FA3" stroke-width="1.8"
@@ -277,7 +285,7 @@
                 </div>
 
                 <!-- Card 3 -->
-                <div class="service-card fade-up stagger-2">
+                <div class="service-card fade-up stagger-1">
                     <div class="service-icon">
                         <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M8 20 L14 8 L20 20" stroke="#2D6FA3" stroke-width="1.8" stroke-linecap="round"
@@ -336,6 +344,173 @@
         </div>
     </section>
 
+    <!-- ═══ MODALIDAD ═══════════════════════════════════════════════ -->
+    <section id="modalidad">
+        <div class="container">
+
+            <div class="modalidad-header fade-up">
+                <span class="section-label">Flexibilidad total</span>
+                <h2 class="section-title">Elige cómo <span>quieres atenderte</span></h2>
+                <p class="section-desc">Adapto cada proceso a tu situación. Puedes combinar ambas modalidades según tus
+                    necesidades y disponibilidad.</p>
+            </div>
+
+            <div class="modalidad-grid">
+
+                <!-- Presencial -->
+                <div class="publico-card modalidad-card fade-up">
+                    <div class="modalidad-card-icon">
+                        <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                    </div>
+                    <h3 class="modalidad-card-title">Presencial</h3>
+                    <p class="modalidad-card-desc">Atención en consultorio ubicado en Puebla, México. Un espacio cálido,
+                        privado y equipado para una evaluación o sesión de alta calidad.</p>
+                    <ul class="modalidad-features">
+                        <li>Consultorio en Puebla, Puebla</li>
+                        <li>Material de evaluación estandarizado</li>
+                        <li>Ambiente privado y profesional</li>
+                        <li>Lun–Vie 9:00–19:00 · Sáb 9:00–14:00</li>
+                    </ul>
+                </div>
+
+                <!-- Divider -->
+                <div class="modalidad-divider fade-up stagger-1">
+                    <span>ó</span>
+                </div>
+
+                <!-- En línea -->
+                <div class="publico-card modalidad-card fade-up stagger-1">
+                    <div class="modalidad-card-icon modalidad-card-icon--online">
+                        <i class="fa-solid fa-video" aria-hidden="true"></i>
+                    </div>
+                    <h3 class="modalidad-card-title">En Línea</h3>
+                    <p class="modalidad-card-desc">Sesiones por videollamada desde donde estés. La misma calidad
+                        profesional y cercanía, sin importar la distancia.</p>
+                    <ul class="modalidad-features">
+                        <li>Zoom, Google Meet o Teams</li>
+                        <li>Rehabilitación cognitiva remota</li>
+                        <li>Seguimiento y retroalimentación continua</li>
+                        <li>Horarios flexibles y accesibles</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <p class="modalidad-note fade-up">
+                <i class="fa-solid fa-arrows-left-right" aria-hidden="true"></i> Puedes alternar sesiones presenciales
+                y en línea según tu agenda y necesidades.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- ═══ PRECIOS + CALENDLY ══════════════════════════════════════ -->
+    <section id="agendar">
+        <div class="container">
+
+            <!-- Header -->
+            <div class="agendar-header fade-up">
+                <span class="section-label">Transparencia total</span>
+                <h2 class="section-title">Inversión en tu <span>bienestar cognitivo</span></h2>
+                <p class="section-desc">Cada servicio incluye valoración inicial sin costo. Los precios varían según la
+                    complejidad del caso.</p>
+            </div>
+
+            <!-- Cards de precios -->
+            <div class="pricing-grid">
+
+                <div class="service-card pricing-card fade-up">
+                    <div class="pricing-icon">
+                        <i class="fa-solid fa-brain" aria-hidden="true"></i>
+                    </div>
+                    <h3 class="pricing-name">Evaluación Neuropsicológica</h3>
+                    <p class="pricing-desc">Valoración integral con informe clínico detallado y sesión de
+                        retroalimentación.</p>
+                    <div class="pricing-range">
+                        <span class="pricing-desde">Desde</span>
+                        <span class="pricing-price">$2,500</span>
+                        <span class="pricing-currency">MXN</span>
+                    </div>
+                    <ul class="pricing-includes">
+                        <li>Sesión de valoración inicial gratuita</li>
+                        <li>Pruebas estandarizadas</li>
+                        <li>Informe clínico completo</li>
+                        <li>Retroalimentación con paciente y familia</li>
+                    </ul>
+                    <a href="#calendly-widget" class="btn-pricing">Agendar valoración →</a>
+                </div>
+
+                <div class="service-card pricing-card pricing-card--featured fade-up stagger-1">
+                    <div class="pricing-badge">Más solicitado</div>
+                    <div class="pricing-icon pricing-icon--featured">
+                        <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+                    </div>
+                    <h3 class="pricing-name">Rehab. Cognitiva</h3>
+                    <p class="pricing-desc">Programa personalizado de entrenamiento cognitivo con seguimiento
+                        continuo.</p>
+                    <div class="pricing-range">
+                        <span class="pricing-desde">Desde</span>
+                        <span class="pricing-price">$800</span>
+                        <span class="pricing-currency">MXN / sesión</span>
+                    </div>
+                    <ul class="pricing-includes">
+                        <li>Plan de intervención individualizado</li>
+                        <li>Sesiones presenciales u online</li>
+                        <li>Seguimiento y ajuste continuo</li>
+                        <li>Apoyo a familiares y cuidadores</li>
+                    </ul>
+                    <a href="#calendly-widget" class="btn-pricing btn-pricing--featured">Agendar sesión →</a>
+                </div>
+
+                <div class="service-card pricing-card fade-up stagger-2">
+                    <div class="pricing-icon">
+                        <i class="fa-solid fa-hand" aria-hidden="true"></i>
+                    </div>
+                    <h3 class="pricing-name">Rehab. Perceptual y Motriz</h3>
+                    <p class="pricing-desc">Intervención especializada en alteraciones sensoriales, perceptuales y
+                        motrices.</p>
+                    <div class="pricing-range">
+                        <span class="pricing-desde">Desde</span>
+                        <span class="pricing-price">$900</span>
+                        <span class="pricing-currency">MXN / sesión</span>
+                    </div>
+                    <ul class="pricing-includes">
+                        <li>Evaluación sensorial y motriz</li>
+                        <li>Ejercicios de integración perceptual</li>
+                        <li>Coordinación visomotora</li>
+                        <li>Enfoque multidisciplinario</li>
+                    </ul>
+                    <a href="#calendly-widget" class="btn-pricing">Agendar valoración →</a>
+                </div>
+
+            </div>
+
+            <!-- Nota de precios -->
+            <p class="pricing-note fade-up">
+                <i class="fa-regular fa-comment-dots" aria-hidden="true"></i> Los precios son orientativos. La
+                cotización final se define en la valoración inicial gratuita según las necesidades de cada caso.
+            </p>
+
+            <!-- Calendly inline embed -->
+            <div class="calendly-wrap fade-up" id="calendly-widget">
+                <div class="calendly-header">
+                    <span class="section-label">Agenda tu cita</span>
+                    <h2 class="section-title">Elige el día y hora <span>que más te convenga</span></h2>
+                    <p class="section-desc">Selecciona un horario disponible directamente en el calendario. Sin
+                        llamadas, sin esperas.</p>
+                </div>
+                <!-- 🔑 Reemplaza la URL con el link real de Calendly de Abril -->
+                <div class="calendly-inline-widget"
+                    data-url="https://calendly.com/tu-usuario-aqui?hide_gdpr_banner=1&primary_color=2d6fa3"
+                    style="min-width:320px;height:700px;">
+                </div>
+                <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js"
+                    async></script>
+            </div>
+
+        </div>
+    </section>
+
     <!-- ═══ CONTACTO ════════════════════════════════════════════════ -->
     <section id="contacto">
         <div class="container">
@@ -383,14 +558,16 @@
                             </div>
                         </div>
                         <div class="contact-item">
-                            <div class="contact-item-icon"><i class="fa-regular fa-envelope" aria-hidden="true"></i></div>
+                            <div class="contact-item-icon"><i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                            </div>
                             <div>
                                 <div class="contact-item-label">Correo</div>
                                 <div class="contact-item-value">abril@neuropsicologia.mx</div>
                             </div>
                         </div>
                         <div class="contact-item">
-                            <div class="contact-item-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></div>
+                            <div class="contact-item-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                            </div>
                             <div>
                                 <div class="contact-item-label">Ubicación</div>
                                 <div class="contact-item-value">Puebla, Puebla, México</div>
@@ -441,6 +618,7 @@
                         <li><a href="#inicio">Inicio</a></li>
                         <li><a href="#sobre-mi">Sobre Mí</a></li>
                         <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#agendar">Precios</a></li>
                         <li><a href="#contacto">Contacto</a></li>
                     </ul>
                 </div>
@@ -460,9 +638,10 @@
         </div>
     </footer>
 
-    <!-- GSAP + ScrollTrigger (animaciones premium) -->
+    <!-- GSAP + ScrollTrigger -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="gsap.min.js" defer></script>
     <script src="js/nav.js"></script>
     <script src="js/scroll-animations.js"></script>
     <script src="js/hero-parallax.js"></script>

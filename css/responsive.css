@@ -45,6 +45,30 @@
     gap: 3rem;
   }
 
+  /* Modalidad */
+  .modalidad-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+  }
+
+  .modalidad-divider {
+    display: none;
+  }
+
+  /* Precios */
+  .pricing-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+  }
+
+  .pricing-card--featured {
+    transform: none;
+  }
+
+  .pricing-card--featured:hover {
+    transform: translateY(-6px);
+  }
+
   .footer-grid {
     grid-template-columns: 1fr 1fr;
     gap: 2.5rem;
@@ -198,6 +222,39 @@
   .service-btn {
     min-height: 44px;
     align-items: center;
+  }
+
+  /* Modalidad móvil */
+  .modalidad-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .modalidad-card-title {
+    font-size: 1.25rem;
+  }
+
+  /* Precios móvil */
+  .pricing-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .pricing-card--featured {
+    transform: none;
+    order: -1;
+  }
+
+  .pricing-card--featured:hover {
+    transform: translateY(-6px);
+  }
+
+  .pricing-note {
+    margin-bottom: 3rem;
+  }
+
+  .calendly-header {
+    padding: 2.2rem 1.5rem 1.8rem;
   }
 
   /* Público */
@@ -368,7 +425,8 @@
   }
 
   .service-card,
-  .publico-card {
+  .publico-card,
+  .pricing-card {
     padding: 1.25rem 1rem;
   }
 
